@@ -43,7 +43,9 @@ def svg(height, content):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}" role="img">
 <style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}
 </style>
-{content}
+<defs><clipPath id="reveal"><rect x="0" y="0" width="700" height="{height}"><animate attributeName="width" from="0" to="700" begin="0s" dur="2.6s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#reveal)">{content}</g>
+<rect x="0" y="0" width="2" height="{height}" fill="#50d6f4" opacity="0"><animate attributeName="x" from="0" to="700" begin="0s" dur="2.6s" fill="freeze"/><set attributeName="opacity" to="0.55" begin="0s"/><set attributeName="opacity" to="0" begin="2.6s"/></rect>
 </svg>'''
 
 
@@ -60,7 +62,7 @@ def generate(user):
 <text x="694" y="29" text-anchor="end" class="small">{active} active days</text>
 <text x="694" y="50" text-anchor="end" class="muted">{max(totals, default=0)} best week</text>
 <line x1="6" y1="143" x2="694" y2="143" stroke="#30363d"/>
-<polyline class="graph" points="{points}" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"><animate attributeName="opacity" values="1;0.6;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" repeatCount="indefinite"/></polyline>'''
+<polyline class="graph" points="{points}" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"/>'''
     (ROOT / 'assets' / 'stats.svg').write_text(svg(155, hero), encoding='utf-8')
 
     runs, run = [], 0
@@ -90,10 +92,10 @@ def generate(user):
         y = 125 + i * 26
         width = 390 * size / total
         lines.extend([f'<text x="6" y="{y}" class="small">{html.escape(name)}</text>',
-                      f'<rect class="bar" x="150" y="{y-10}" width="{width:.1f}" height="8" rx="2" fill="#c9d1d9"><animate attributeName="opacity" values="1;0.7;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" begin="{i * 0.25:.2f}s" repeatCount="indefinite"/></rect>',
+                      f'<rect class="bar" x="150" y="{y-10}" width="{width:.1f}" height="8" rx="2" fill="#c9d1d9"/>',
                       f'<text x="560" y="{y}" class="muted">{size / total:.0%}</text>'])
     lines.append('<text x="6" y="280" class="label">THE YEAR · ONE CHARACTER PER DAY</text>')
-    lines.append('<g class="calendar"><animate attributeName="opacity" values="1;0.7;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="7s" repeatCount="indefinite"/>')
+    lines.append('<g class="calendar">')
     chars = '·░▒▓█'
     for i, week in enumerate(weeks):
         for d in week['contributionDays']:
