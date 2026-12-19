@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="24" viewBox="0 0 700 24" role="img" aria-label="Decorative divider">
+  <defs><linearGradient id="g"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".36" stop-color="#22d3ee"/><stop offset=".64" stop-color="#5688ff"/><stop offset="1" stop-color="#5688ff" stop-opacity="0"/></linearGradient></defs>
+  <path d="M20 12h302m56 0h302" fill="none" stroke="url(#g)" stroke-width="1.5"/>
+  <path d="M340 12l10-5 10 5-10 5z" fill="none" stroke="#41c9ef" stroke-width="1.5"/>
+  <circle cx="350" cy="12" r="2" fill="#80eaff"/>
+</svg>

@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1440" viewBox="0 0 1440 1440" role="img" aria-label="ASCII art of an owl in a circular ornamental frame">
 <defs><linearGradient id="owl-colors" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1440"><stop class="top" offset="0%"/><stop class="middle" offset="52%"/><stop class="bottom" offset="100%"/></linearGradient></defs>
 <style>text{fill:url(#owl-colors);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}.top{stop-color:#007d91}.middle{stop-color:#007cbb}.bottom{stop-color:#174cbb}@media(prefers-color-scheme:dark){.top{stop-color:#80ffff}.middle{stop-color:#22d3ee}.bottom{stop-color:#4b7dff}}</style>
+<g>
+<animate attributeName="opacity" values="1;0.88;1" dur="6s" repeatCount="indefinite"/>
 <text x="688" y="29" opacity="0.36">+</text>
 <text x="696" y="29" opacity="0.47">+</text>
 <text x="704" y="29" opacity="0.42">+</text>
@@ -9502,4 +9504,5 @@
 <text x="728" y="1421" opacity="0.51">+</text>
 <text x="736" y="1421" opacity="0.55">+</text>
 <text x="744" y="1421" opacity="0.16">.</text>
+</g>
 </svg>

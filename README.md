@@ -4,9 +4,15 @@
 
 <img src="./assets/name-banner.png" width="700" alt="WAHANGGAAA" />
 
+<img src="./assets/terminal.svg" width="600" alt="building, learning, and exploring" />
+
+<img src="./assets/divider.svg" width="700" alt="" />
+
 <img src="./assets/stats.svg" width="700" alt="GitHub contributions over the last year" />
 
-[github](https://github.com/wah-anggaaa) · [x / twitter](https://x.com/wahanggaaa) · [repositories](https://github.com/wah-anggaaa?tab=repositories)
+[<img src="./assets/social-github.svg" width="112" alt="GitHub" />](https://github.com/wah-anggaaa) &nbsp; [<img src="./assets/social-x.svg" width="78" alt="X / Twitter" />](https://x.com/wahanggaaa) &nbsp; [<img src="./assets/social-repos.svg" width="145" alt="Repositories" />](https://github.com/wah-anggaaa?tab=repositories)
+
+<img src="./assets/divider.svg" width="700" alt="" />
 
 </div>
 
