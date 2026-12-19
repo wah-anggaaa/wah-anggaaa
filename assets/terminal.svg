@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="48" viewBox="0 0 600 48" role="img" aria-label="building, learning, and exploring">
-  <style>text{font: 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#096b88}.prompt{fill:#1768c4}.cursor{fill:#096b88}@media(prefers-color-scheme:dark){text{fill:#8de9f5}.prompt{fill:#6ca5ff}.cursor{fill:#8de9f5}}</style>
-  <text x="300" y="30" text-anchor="middle"><tspan class="prompt">&gt;</tspan> building, learning, and exploring<tspan class="cursor">_</tspan></text>
+  <style>text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#096b88}.prompt{fill:#1768c4}@media(prefers-color-scheme:dark){text{fill:#8de9f5}.prompt{fill:#6ca5ff}}</style>
+  <!-- Finished text remains visible if SVG animation is unavailable. -->
+  <text x="300" y="30" text-anchor="middle"><tspan class="prompt">&gt;</tspan> building, learning, and exploring_<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.10;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></text>
+  <text x="300" y="30" text-anchor="middle" opacity="0"><tspan class="prompt">&gt;</tspan> #u1l?1ng, l3@rn!ng, @nd 3xp10r!ng_<animate attributeName="opacity" values="1;0;0;0;0;0" keyTimes="0;0.025;0.05;0.075;0.10;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></text>
+  <text x="300" y="30" text-anchor="middle" opacity="0"><tspan class="prompt">&gt;</tspan> bu!ld1ng, le@rn?ng, and 3xpl0r!ng_<animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0;0.025;0.05;0.075;0.10;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></text>
+  <text x="300" y="30" text-anchor="middle" opacity="0"><tspan class="prompt">&gt;</tspan> build!ng, learn1ng, and expl0r!ng_<animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0;0.025;0.05;0.075;0.10;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></text>
+  <text x="300" y="30" text-anchor="middle" opacity="0"><tspan class="prompt">&gt;</tspan> building, learning, and explor!ng_<animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0;0.025;0.05;0.075;0.10;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></text>
 </svg>
