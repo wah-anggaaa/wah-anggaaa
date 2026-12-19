@@ -10,20 +10,6 @@
 
 </div>
 
-### `about` ──────────────────────────────────────────
-
-Hi, I'm **wah-anggaaa**. Welcome to my corner of GitHub! 👋
-
-<!-- TODO: Tulis bio singkatmu di sini, misalnya apa yang sedang kamu pelajari atau buat. -->
-
-### `projects` ───────────────────────────────────────
-
-**[TRULEK](https://github.com/wah-anggaaa/trulek-agent)** · <samp>Rust, Tauri, React, TypeScript</samp>  
-A local-first, open-source desktop coding workspace for Windows and Linux. Currently in development.
-
-**[dsh-plugin-chromium](https://github.com/wah-anggaaa/dsh-plugin-chromium)** · <samp>JavaScript</samp>  
-A personal browser agent for Chromium browsers, built as a DeepSeek Harness plugin and MCP server.
-
 ### `stats` ──────────────────────────────────────────
 
 <div align="center">
