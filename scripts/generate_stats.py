@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """Generate lightweight GitHub profile SVGs using the GitHub GraphQL API."""
-import base64
 import html
 import json
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
-
-from resvg_py import svg_to_bytes
 
 ROOT = Path(__file__).resolve().parent.parent
 LOGIN = os.environ.get('GH_LOGIN', 'wah-anggaaa')
@@ -43,16 +40,12 @@ def fetch():
 
 
 def svg(height, content):
-    # Rasterize the static details once during generation. Animating a clip on
-    # one image is much lighter on phones than clipping hundreds of text nodes.
-    source = f'''<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}">
-<style>text {{ font-family: "DejaVu Sans Mono"; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}</style>
-{content}
-</svg>'''
-    image = base64.b64encode(svg_to_bytes(svg_string=source, zoom=2, font_files=[str(ROOT / 'scripts/fonts/DejaVuSansMono.ttf'), str(ROOT / 'scripts/fonts/DejaVuSansMono-Bold.ttf')])).decode('ascii')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}" role="img">
-<defs><clipPath id="reveal"><rect width="700" height="{height}"><animate attributeName="width" values="0;700;700" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/></rect></clipPath></defs>
-<image width="700" height="{height}" href="data:image/png;base64,{image}" clip-path="url(#reveal)"/>
+<style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}
+</style>
+<defs><clipPath id="reveal"><rect x="0" y="0" width="700" height="{height}"><animate attributeName="width" values="0;700;700" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/></rect></clipPath></defs>
+<g clip-path="url(#reveal)">{content}</g>
+<rect x="0" y="0" width="2" height="{height}" fill="#50d6f4" opacity="0"><animate attributeName="x" values="0;700;700" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.55;0;0" keyTimes="0;0.29;0.3;1" dur="10s" repeatCount="indefinite"/></rect>
 </svg>'''
 
 
