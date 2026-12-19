@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="155" viewBox="0 0 700 155" role="img">
 <style>text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 } .muted { fill: #8b949e; font-size: 12px } .big { fill: #f0f6fc; font-size: 46px; font-weight: 600 } .small { font-size: 13px } .label { fill: #8b949e; font-size: 11px; letter-spacing: 2px }
-@keyframes draw-line { from { stroke-dasharray: 2000; stroke-dashoffset: 2000 } to { stroke-dasharray: 2000; stroke-dashoffset: 0 } }
-@keyframes appear { from { opacity: .35 } to { opacity: 1 } }
-@media (prefers-reduced-motion: no-preference) { .graph { animation: draw-line 2.2s ease-out both } .bar { animation: appear 1.3s ease-out both } .calendar { animation: appear 1.8s ease-out both } }
 </style>
 <text x="6" y="51" class="big">155</text>
 <text x="6" y="73" class="muted">contributions in the last year</text>
 <text x="694" y="29" text-anchor="end" class="small">9 active days</text>
 <text x="694" y="50" text-anchor="end" class="muted">73 best week</text>
 <line x1="6" y1="143" x2="694" y2="143" stroke="#30363d"/>
-<polyline class="graph" points="6.0,142.0 19.2,142.0 32.5,142.0 45.7,142.0 58.9,142.0 72.2,142.0 85.4,142.0 98.6,142.0 111.8,142.0 125.1,142.0 138.3,142.0 151.5,142.0 164.8,142.0 178.0,142.0 191.2,142.0 204.5,142.0 217.7,142.0 230.9,142.0 244.2,142.0 257.4,142.0 270.6,142.0 283.8,142.0 297.1,142.0 310.3,142.0 323.5,142.0 336.8,142.0 350.0,142.0 363.2,142.0 376.5,142.0 389.7,142.0 402.9,142.0 416.2,141.3 429.4,142.0 442.6,142.0 455.8,142.0 469.1,142.0 482.3,142.0 495.5,142.0 508.8,142.0 522.0,142.0 535.2,142.0 548.5,142.0 561.7,142.0 574.9,142.0 588.2,142.0 601.4,142.0 614.6,142.0 627.8,142.0 641.1,142.0 654.3,136.7 667.5,94.0 680.8,95.3 694.0,140.7" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"/>
+<polyline class="graph" points="6.0,142.0 19.2,142.0 32.5,142.0 45.7,142.0 58.9,142.0 72.2,142.0 85.4,142.0 98.6,142.0 111.8,142.0 125.1,142.0 138.3,142.0 151.5,142.0 164.8,142.0 178.0,142.0 191.2,142.0 204.5,142.0 217.7,142.0 230.9,142.0 244.2,142.0 257.4,142.0 270.6,142.0 283.8,142.0 297.1,142.0 310.3,142.0 323.5,142.0 336.8,142.0 350.0,142.0 363.2,142.0 376.5,142.0 389.7,142.0 402.9,142.0 416.2,141.3 429.4,142.0 442.6,142.0 455.8,142.0 469.1,142.0 482.3,142.0 495.5,142.0 508.8,142.0 522.0,142.0 535.2,142.0 548.5,142.0 561.7,142.0 574.9,142.0 588.2,142.0 601.4,142.0 614.6,142.0 627.8,142.0 641.1,142.0 654.3,136.7 667.5,94.0 680.8,95.3 694.0,140.7" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"><animate attributeName="opacity" values="1;0.6;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" repeatCount="indefinite"/></polyline>
 </svg>
