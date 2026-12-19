@@ -43,9 +43,9 @@ def svg(height, content):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}" role="img">
 <style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}
 </style>
-<defs><clipPath id="reveal"><rect x="0" y="0" width="700" height="{height}"><animate attributeName="width" from="0" to="700" begin="0s" dur="2.6s" fill="freeze"/></rect></clipPath></defs>
+<defs><clipPath id="reveal"><rect x="0" y="0" width="700" height="{height}"><animate attributeName="width" values="0;700;700" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/></rect></clipPath></defs>
 <g clip-path="url(#reveal)">{content}</g>
-<rect x="0" y="0" width="2" height="{height}" fill="#50d6f4" opacity="0"><animate attributeName="x" from="0" to="700" begin="0s" dur="2.6s" fill="freeze"/><set attributeName="opacity" to="0.55" begin="0s"/><set attributeName="opacity" to="0" begin="2.6s"/></rect>
+<rect x="0" y="0" width="2" height="{height}" fill="#50d6f4" opacity="0"><animate attributeName="x" values="0;700;700" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.55;0;0" keyTimes="0;0.29;0.3;1" dur="10s" repeatCount="indefinite"/></rect>
 </svg>'''
 
 
