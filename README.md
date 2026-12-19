@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portrait.svg" width="600" alt="Potret ASCII dari foto profil" />
+<img src="./assets/portrait.svg" width="600" alt="ASCII art burung hantu dalam bingkai" />
 
 <img src="./assets/stats.svg" width="700" alt="GitHub contributions over the last year" />
 
