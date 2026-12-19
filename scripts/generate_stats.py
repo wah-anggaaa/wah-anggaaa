@@ -41,7 +41,11 @@ def fetch():
 
 def svg(height, content):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{height}" viewBox="0 0 700 {height}" role="img">
-<style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}</style>
+<style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}
+@keyframes draw-line {{ from {{ stroke-dasharray: 2000; stroke-dashoffset: 2000 }} to {{ stroke-dasharray: 2000; stroke-dashoffset: 0 }} }}
+@keyframes appear {{ from {{ opacity: .35 }} to {{ opacity: 1 }} }}
+@media (prefers-reduced-motion: no-preference) {{ .graph {{ animation: draw-line 2.2s ease-out both }} .bar {{ animation: appear 1.3s ease-out both }} .calendar {{ animation: appear 1.8s ease-out both }} }}
+</style>
 {content}
 </svg>'''
 
@@ -59,7 +63,7 @@ def generate(user):
 <text x="694" y="29" text-anchor="end" class="small">{active} active days</text>
 <text x="694" y="50" text-anchor="end" class="muted">{max(totals, default=0)} best week</text>
 <line x1="6" y1="143" x2="694" y2="143" stroke="#30363d"/>
-<polyline points="{points}" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"/>'''
+<polyline class="graph" points="{points}" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round"/>'''
     (ROOT / 'assets' / 'stats.svg').write_text(svg(155, hero), encoding='utf-8')
 
     runs, run = [], 0
@@ -89,9 +93,10 @@ def generate(user):
         y = 125 + i * 26
         width = 390 * size / total
         lines.extend([f'<text x="6" y="{y}" class="small">{html.escape(name)}</text>',
-                      f'<rect x="150" y="{y-10}" width="{width:.1f}" height="8" rx="2" fill="#c9d1d9"/>',
+                      f'<rect class="bar" x="150" y="{y-10}" width="{width:.1f}" height="8" rx="2" fill="#c9d1d9"/>',
                       f'<text x="560" y="{y}" class="muted">{size / total:.0%}</text>'])
     lines.append('<text x="6" y="280" class="label">THE YEAR · ONE CHARACTER PER DAY</text>')
+    lines.append('<g class="calendar">')
     chars = '·░▒▓█'
     for i, week in enumerate(weeks):
         for d in week['contributionDays']:
@@ -101,6 +106,7 @@ def generate(user):
             n = d['contributionCount']
             symbol = chars[0 if n == 0 else 1 if n < 3 else 2 if n < 6 else 3 if n < 10 else 4]
             lines.append(f'<text x="{6+i*12.6:.1f}" y="{305+weekday*15}" class="small">{symbol}</text>')
+    lines.append('</g>')
     (ROOT / 'assets' / 'details.svg').write_text(svg(410, '\n'.join(lines)), encoding='utf-8')
 
 
