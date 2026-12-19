@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portrait.svg" width="600" alt="ASCII art burung hantu dalam bingkai" />
+<img src="./assets/owl.png" width="600" alt="ASCII art burung hantu dalam bingkai" />
 
 <img src="./assets/name-banner.png" width="700" alt="WAHANGGAAA" />
 

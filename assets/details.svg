@@ -390,6 +390,6 @@
 <text x="648.6" y="395" class="small">·</text>
 <text x="661.2" y="305" class="small">░</text>
 </g>
-<line x1="6" y1="417" x2="694" y2="417" stroke="#233743" stroke-width="1"/>
-<circle cx="6" cy="417" r="2.5" fill="#50d6f4"><animate attributeName="cx" values="6;694;6" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/></circle>
+<line x1="280" y1="417" x2="420" y2="417" stroke="#233743" stroke-width="1"/>
+<circle cx="280" cy="417" r="2.5" fill="#50d6f4"><animate attributeName="cx" values="280;420;280" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/></circle>
 </svg>

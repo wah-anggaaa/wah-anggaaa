@@ -44,8 +44,8 @@ def svg(height, content):
 <style>text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9 }} .muted {{ fill: #8b949e; font-size: 12px }} .big {{ fill: #f0f6fc; font-size: 46px; font-weight: 600 }} .small {{ font-size: 13px }} .label {{ fill: #8b949e; font-size: 11px; letter-spacing: 2px }}
 </style>
 {content}
-<line x1="6" y1="{height + 7}" x2="694" y2="{height + 7}" stroke="#233743" stroke-width="1"/>
-<circle cx="6" cy="{height + 7}" r="2.5" fill="#50d6f4"><animate attributeName="cx" values="6;694;6" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/></circle>
+<line x1="280" y1="{height + 7}" x2="420" y2="{height + 7}" stroke="#233743" stroke-width="1"/>
+<circle cx="280" cy="{height + 7}" r="2.5" fill="#50d6f4"><animate attributeName="cx" values="280;420;280" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/></circle>
 </svg>'''
 
 
