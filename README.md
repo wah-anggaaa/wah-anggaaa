@@ -1,14 +1,6 @@
 <div align="center">
 
-```text
-                  .  *       .
-            *          .          *
-                 /\_/\\
-                ( o.o )    hello, world!
-                 > ^ <
-           .                 .
-                 W A H A N G G A A A
-```
+<img src="./assets/portrait.svg" width="600" alt="ASCII art dari foto profil di tepi laut" />
 
 <img src="./assets/stats.svg" width="700" alt="GitHub contributions over the last year" />
 
