@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://ink-folk.vercel.app/api/v1/folk/svg?seed=Harper&amp;shape=square&amp;background=transparent&amp;scale=136&amp;gender=masculine&amp;glasses=none&amp;mouth=calm" width="280" alt="Avatar Inkfolk" />
+<img src="https://ink-folk.vercel.app/api/v1/ink/svg?seed=Harper&amp;shape=square&amp;background=transparent&amp;scale=99&amp;extra=none&amp;gender=masculine&amp;glasses=none&amp;mouth=calm" width="280" alt="Avatar Inkfolk" />
 
 <img src="./assets/name-banner.png" width="700" alt="WAHANGGAAA" />
 
