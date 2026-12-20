@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/owl.png" width="600" alt="ASCII art burung hantu dalam bingkai" />
+<img src="https://ink-folk.vercel.app/api/v1/folk/svg?seed=Harper&amp;shape=square&amp;background=transparent&amp;scale=136&amp;gender=masculine&amp;glasses=none&amp;mouth=calm" width="280" alt="Avatar Inkfolk" />
 
 <img src="./assets/name-banner.png" width="700" alt="WAHANGGAAA" />
 
